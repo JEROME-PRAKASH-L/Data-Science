@@ -77,4 +77,25 @@ python src/visualize.py           # generate charts + findings
 
 ---
 
-**Status:** ✅ Completed — dataset cleaned, insights visualised, report prepared.
+## 8. Predictive Modeling Addendum
+
+The repository now includes a second supervised-learning stage:
+
+- `src/predictive_modeling.py` trains Linear Regression, Decision Tree, and
+  Random Forest models.
+- Regression predicts order `revenue`.
+- Classification predicts whether an order is high-value.
+- Evaluation outputs include model metrics, a confusion matrix, and ROC curves.
+
+Run it with:
+
+```bash
+python src/predictive_modeling.py
+```
+
+See `reports/modeling_findings.md` for the generated modeling summary.
+
+---
+
+**Status:** Completed — dataset cleaned, insights visualised, predictive models
+trained and evaluated.

@@ -1,0 +1,6 @@
+,precision,recall,f1-score,support
+standard_order,1.0,1.0,1.0,150.0
+high_value_order,1.0,1.0,1.0,50.0
+accuracy,1.0,1.0,1.0,1.0
+macro avg,1.0,1.0,1.0,200.0
+weighted avg,1.0,1.0,1.0,200.0
